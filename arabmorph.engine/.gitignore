@@ -1,0 +1,14 @@
+# Fichiers compilés
+*.class
+out/
+bin/
+
+# Fichiers IntelliJ
+.idea/
+*.iml
+
+# Logs
+*.log
+
+# Mac/Linux
+.DS_Store
